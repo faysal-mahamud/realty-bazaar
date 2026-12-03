@@ -540,3 +540,49 @@ ol {
 }
 /* Services part end */
 
+/* Best part start */
+.best-section {
+  padding: 56px 0;
+  min-height: 482px;
+}
+
+.best-container {
+  max-width: 1092px;
+}
+
+.best-row {
+  align-items: center;
+  justify-content: center;
+  --bs-gutter-y: 40px;
+}
+
+.best-illus-col {
+  text-align: center;
+}
+
+.best-text-col {
+  padding-left: 24px;
+}
+
+.best-heading {
+  margin-bottom: 22px;
+}
+
+.illus-svg {
+  max-width: 497px;
+  width: 100%;
+  height: auto;
+}
+
+.rb-square-list {
+  list-style: square;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 16px;
+  color: var(--dark);
+  margin-bottom: 24px;
+}
+/* Best part end */
+
