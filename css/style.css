@@ -150,3 +150,95 @@ ol {
 }
 /* Common css part end */
 
+/* Header part start */
+.site-header {
+  background-color: #FFFFFF;
+  min-height: 108px;
+  display: flex;
+  align-items: center;
+}
+
+.site-header .navbar {
+  width: 100%;
+  padding: 20px 0;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.rb-logo {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  padding: 0;
+}
+
+.rb-logo-img {
+  width: 147px;
+  height: 50px;
+  display: block;
+}
+
+.location-pill {
+  background-color: #EAEAEA;
+  color: var(--navy);
+  font-size: 14px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 22px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.rb-toggler {
+  border: none;
+  box-shadow: none;
+}
+
+.rb-toggler:focus {
+  box-shadow: none;
+}
+
+.rb-nav-links {
+  gap: 30px;
+  margin: 0 auto;
+}
+
+.rb-nav-links .nav-link {
+  font-size: 16px;
+  color: var(--dark);
+  padding: 4px 0;
+}
+
+.rb-nav-links .nav-link:hover {
+  color: var(--blue);
+}
+
+.nav-chevron {
+  margin-left: 4px;
+  font-size: 12px;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.nav-icon-btn {
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: transparent;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+/* Header part end */
+
