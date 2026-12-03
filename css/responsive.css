@@ -1,0 +1,393 @@
+/* Responsive part start */
+
+/* Extra large devices (1400px and up) */
+@media (min-width: 1400px) {
+  .rb-container {
+    max-width: 1324px;
+  }
+  .partners-container {
+    max-width: 1400px;
+  }
+}
+
+/* Large devices (1200px to 1399.98px) */
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+  .rb-container,
+  .partners-container {
+    max-width: 1140px;
+  }
+  .hero-banner {
+    padding: 76px 72px 44px;
+  }
+  .rb-nav-links {
+    gap: 22px;
+  }
+  .search-tabs {
+    gap: 32px;
+  }
+  .search-controls {
+    gap: 20px;
+  }
+  .deals-nav-btn {
+    display: none;
+  }
+  .partner-logo img {
+    width: 160px;
+    height: auto;
+  }
+}
+
+/* Desktops (992px to 1199.98px) */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .rb-container,
+  .partners-container {
+    max-width: 960px;
+  }
+  .rb-nav-links {
+    gap: 16px;
+  }
+  .hero-banner {
+    padding: 56px 40px 32px;
+    min-height: 500px;
+  }
+  .hero-title {
+    font-size: 42px;
+    line-height: 1.15;
+  }
+  .search-tabs {
+    gap: 22px;
+  }
+  .search-controls {
+    grid-template-columns: auto auto 1fr auto;
+    gap: 14px;
+  }
+  .s-field {
+    padding-right: 14px;
+  }
+  .deals-nav-btn {
+    display: none;
+  }
+  .partner-logo img {
+    width: 135px;
+    height: auto;
+  }
+}
+
+/* Tablets (768px to 991.98px) */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .services-row,
+  .categories-row,
+  .deals-row,
+  .projects-row,
+  .projects-inner-row {
+    --bs-gutter-x: 24px;
+  }
+  .site-header {
+    min-height: 78px;
+  }
+  .rb-nav-links {
+    gap: 12px;
+    padding: 14px 0;
+  }
+  .header-actions {
+    margin-top: 12px;
+  }
+  .hero-banner {
+    padding: 40px 24px 28px;
+    min-height: auto;
+  }
+  .hero-building-img {
+    opacity: 0.22;
+    max-width: 100%;
+  }
+  .hero-title {
+    font-size: 36px;
+    line-height: 1.2;
+  }
+  .hero-subtitle {
+    font-size: 18px;
+    line-height: 1.4;
+  }
+  .search-tabs {
+    gap: 20px;
+  }
+  .search-controls {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .s-field {
+    border-right: none;
+    border-bottom: 1px solid #EBEBEB;
+    padding-bottom: 12px;
+    padding-right: 0;
+    height: auto;
+  }
+  .best-text-col {
+    padding-left: 12px;
+  }
+  .cat-col:not(:last-child)::after {
+    display: none;
+  }
+  .deals-nav-btn {
+    display: none;
+  }
+  .promo-col {
+    justify-content: flex-start;
+  }
+  .promo-card {
+    max-width: 100%;
+  }
+  .sell-cta-card {
+    padding: 28px 24px;
+  }
+  .sell-illus-col {
+    justify-content: center;
+  }
+  .partners-row {
+    justify-content: center;
+  }
+}
+
+/* Small devices (576px to 767.98px) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+  .services-row,
+  .categories-row,
+  .deals-row,
+  .projects-row,
+  .projects-inner-row {
+    --bs-gutter-x: 24px;
+  }
+  .site-header {
+    min-height: 74px;
+  }
+  .rb-nav-links {
+    gap: 10px;
+    padding: 12px 0;
+  }
+  .header-actions {
+    margin-top: 12px;
+  }
+  .hero-section,
+  .services-section,
+  .categories-section,
+  .deals-section,
+  .agents-section,
+  .sell-section,
+  .partners-section {
+    padding-bottom: 56px;
+  }
+  .categories-section,
+  .deals-section,
+  .agents-section {
+    padding-top: 56px;
+  }
+  .hero-banner {
+    padding: 32px 20px 24px;
+    min-height: auto;
+  }
+  .hero-building-img {
+    opacity: 0.2;
+    max-width: 100%;
+  }
+  .hero-title {
+    font-size: 32px;
+    line-height: 1.2;
+  }
+  .hero-subtitle {
+    font-size: 16px;
+    line-height: 1.4;
+  }
+  .search-tabs {
+    gap: 16px;
+  }
+  .s-tab {
+    font-size: 15px;
+  }
+  .search-controls {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .s-field {
+    border-right: none;
+    border-bottom: 1px solid #EBEBEB;
+    padding-bottom: 10px;
+    padding-right: 0;
+    height: auto;
+  }
+  .best-text-col {
+    padding-left: 12px;
+  }
+  .cat-col:not(:last-child)::after {
+    display: none;
+  }
+  .deals-nav-btn {
+    display: none;
+  }
+  .rb-section-title {
+    font-size: 28px;
+  }
+  .rb-sub-heading {
+    font-size: 26px;
+  }
+  .promo-col {
+    justify-content: flex-start;
+  }
+  .promo-card {
+    max-width: 100%;
+  }
+  .sell-cta-card {
+    padding: 26px 20px;
+  }
+  .sell-illus-col {
+    justify-content: center;
+  }
+  .partners-row {
+    justify-content: center;
+  }
+  .partner-logo img {
+    width: 145px;
+    height: auto;
+  }
+}
+
+/* Extra small devices (less than 576px) */
+@media (max-width: 575.98px) {
+  .services-row,
+  .categories-row,
+  .deals-row,
+  .projects-row,
+  .projects-inner-row {
+    --bs-gutter-x: 24px;
+  }
+  .site-header {
+    min-height: 70px;
+  }
+  .location-pill {
+    display: none;
+  }
+  .rb-nav-links {
+    gap: 10px;
+    padding: 12px 0;
+  }
+  .header-actions {
+    margin-top: 12px;
+    flex-wrap: wrap;
+  }
+  .hero-section,
+  .services-section,
+  .categories-section,
+  .deals-section,
+  .agents-section,
+  .sell-section,
+  .partners-section {
+    padding-bottom: 48px;
+  }
+  .categories-section,
+  .deals-section,
+  .agents-section,
+  .projects-section,
+  .best-section,
+  .calc-section {
+    padding-top: 48px;
+  }
+  .hero-banner {
+    padding: 28px 16px 22px;
+    min-height: auto;
+    border-radius: 14px;
+  }
+  .hero-building-img {
+    opacity: 0.18;
+    max-width: 100%;
+  }
+  .hero-title {
+    font-size: 28px;
+    line-height: 1.2;
+  }
+  .hero-subtitle {
+    font-size: 15px;
+    line-height: 1.4;
+  }
+  .hero-search-card {
+    padding: 18px 16px;
+    margin-top: 24px;
+  }
+  .search-tabs {
+    gap: 14px;
+    margin: 0 -16px 14px;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .s-tab {
+    font-size: 14px;
+  }
+  .search-controls {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .s-field {
+    border-right: none;
+    border-bottom: 1px solid #EBEBEB;
+    padding-bottom: 10px;
+    padding-right: 0;
+    height: auto;
+  }
+  .s-actions {
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .best-text-col {
+    padding-left: 12px;
+  }
+  .cat-col:not(:last-child)::after {
+    display: none;
+  }
+  .deals-nav-btn {
+    display: none;
+  }
+  .rb-section-title {
+    font-size: 26px;
+    margin-bottom: 24px;
+  }
+  .rb-sub-heading {
+    font-size: 24px;
+  }
+  .owner-pill-banner {
+    font-size: 14px;
+    padding: 10px 14px;
+    min-width: auto;
+    width: 100%;
+    height: auto;
+  }
+  .promo-col {
+    justify-content: flex-start;
+  }
+  .promo-card {
+    max-width: 100%;
+  }
+  .agent-role {
+    margin-bottom: 20px;
+  }
+  .sell-cta-card {
+    padding: 24px 18px;
+    border-radius: 20px;
+  }
+  .sell-illus-col {
+    justify-content: center;
+  }
+  .partners-row {
+    justify-content: center;
+    gap: 16px;
+  }
+  .partner-logo img {
+    width: 135px;
+    height: auto;
+  }
+  .app-banner {
+    padding: 24px 16px;
+  }
+  .app-banner h3 {
+    font-size: 24px;
+  }
+}
+
+/* Responsive part end */
