@@ -1092,3 +1092,34 @@ ol {
 }
 /* Sell part end */
 
+/* Partners part start */
+.partners-section {
+  padding: 0 0 95px;
+}
+
+.partners-container {
+  max-width: 1400px;
+  text-align: center;
+}
+
+.partners-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.partner-logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.partner-logo img {
+  width: 196px;
+  height: 80px;
+  display: block;
+}
+/* Partners part end */
+
