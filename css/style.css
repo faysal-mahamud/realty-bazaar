@@ -958,3 +958,88 @@ ol {
 }
 /* Projects part end */
 
+/* Agents part start */
+.agents-section {
+  padding: 95px 0;
+}
+
+.agents-container {
+  max-width: 1220px;
+}
+
+.agents-row {
+  --bs-gutter-x: 24px;
+  --bs-gutter-y: 28px;
+}
+
+.agent-card {
+  background: transparent;
+  border: none;
+  padding: 8px 12px;
+  height: 100%;
+  text-align: center;
+}
+
+.agent-avatar {
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 19px;
+  border: none;
+}
+
+.agent-name {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 6px;
+}
+
+.agent-role {
+  font-size: 17px;
+  color: var(--muted);
+  margin-bottom: 43px;
+}
+
+.agent-socials {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.agent-socials a {
+  color: var(--blue);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.agent-socials .social-box {
+  width: 22px;
+  height: 22px;
+  border: 1.5px solid var(--blue);
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.agent-socials .social-plain {
+  font-size: 22px;
+  line-height: 1;
+}
+
+.agent-socials .social-circle {
+  width: 22px;
+  height: 22px;
+  border: 1.5px solid var(--blue);
+  border-radius: 50%;
+  font-size: 11px;
+}
+
+.agent-socials a:hover {
+  color: var(--blue-dark);
+  border-color: var(--blue-dark);
+}
+/* Agents part end */
+
