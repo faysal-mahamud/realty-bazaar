@@ -664,3 +664,36 @@ ol {
 }
 /* Categories part end */
 
+/* Calculator part start */
+.calc-section {
+  padding: 55px 0;
+  min-height: 482px;
+}
+
+.calc-container {
+  max-width: 1083px;
+}
+
+.calc-row {
+  align-items: center;
+  justify-content: center;
+  --bs-gutter-y: 40px;
+}
+
+.calc-heading {
+  margin-bottom: 18px;
+}
+
+.calc-copy {
+  margin-bottom: 24px;
+}
+
+.calc-illus-col {
+  text-align: center;
+}
+
+.calc-illus-svg {
+  max-width: 500px;
+}
+/* Calculator part end */
+
