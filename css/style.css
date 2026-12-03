@@ -465,3 +465,78 @@ ol {
 }
 /* Hero part end */
 
+/* Services part start */
+.services-section {
+  padding: 0 0 95px;
+}
+
+.services-row {
+  --bs-gutter-x: 28px;
+  --bs-gutter-y: 24px;
+}
+
+.rb-service-card {
+  background: linear-gradient(270deg, #F4FAFF 0%, #FFFFFF 100%);
+  border: 1px solid #E5E5E5;
+  border-radius: 12px;
+  padding: 26px 18px 20px;
+  min-height: 204px;
+  height: 100%;
+}
+
+.rb-service-icon {
+  margin-bottom: 20px;
+}
+
+.rb-service-icon img {
+  width: 64px;
+  height: 64px;
+  display: block;
+}
+
+.rb-service-card h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 8px;
+}
+
+.rb-service-card p {
+  font-size: 16px;
+  color: var(--muted);
+  margin: 0;
+  line-height: 18.4px;
+}
+
+.owner-banner-wrap {
+  text-align: center;
+  margin-top: 32px;
+}
+
+.owner-pill-banner {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  min-width: 514px;
+  max-width: 100%;
+  height: 46px;
+  background: var(--navy);
+  color: #FFFFFF;
+  font-size: 18px;
+  font-weight: 400;
+  padding: 10px 24px;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.owner-pill-banner:hover {
+  color: #FFFFFF;
+  opacity: 0.94;
+}
+
+.sparkle-svg {
+  flex-shrink: 0;
+}
+/* Services part end */
+
