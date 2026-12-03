@@ -1043,3 +1043,52 @@ ol {
 }
 /* Agents part end */
 
+/* Sell part start */
+.sell-section {
+  padding: 0 0 95px;
+}
+
+.sell-container {
+  max-width: 1102px;
+}
+
+.sell-cta-card {
+  background-color: #FDFDFD;
+  border: 1px solid #F3F3F3;
+  border-radius: 31px;
+  padding: 27px 57px;
+  min-height: 324px;
+}
+
+.sell-row {
+  align-items: center;
+  justify-content: space-between;
+  --bs-gutter-y: 24px;
+}
+
+.sell-heading {
+  margin-bottom: 4px;
+}
+
+.sell-sub {
+  font-size: 18px;
+  color: var(--navy);
+  margin-bottom: 30px;
+}
+
+.sell-illus-col {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.sell-illus-svg {
+  max-width: 348px;
+  width: 100%;
+  height: auto;
+}
+
+.btn-lg-rb {
+  padding: 9px 22px;
+}
+/* Sell part end */
+
